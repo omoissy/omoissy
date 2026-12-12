@@ -1,5 +1,8 @@
 # omoissy
 
+**Portfolio:** [omoissy.github.io](https://omoissy.github.io)
+
+
 Data Scientist and Data / AI Engineer. I build data pipelines, analytics
 engineering systems, and evaluated LLM agents, with tests, measured results,
 and honest limits.
